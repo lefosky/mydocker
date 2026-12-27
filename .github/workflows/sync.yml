@@ -1,4 +1,5 @@
 name: Sync Docker Image to Aliyun ACR
+run-name: "Sync ${{ inputs.image }} (${{ inputs.arch }}) to ACR"
 
 on:
   workflow_dispatch:
